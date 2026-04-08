@@ -1,0 +1,1 @@
+print("Next.js handles sitemap dynamically. Placeholder kept for future ping/submit logic.")
